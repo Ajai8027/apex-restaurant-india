@@ -3,7 +3,7 @@
 A responsive single-page landing page for Apex Restaurant, built with React, Vite and CSS Modules. The page presents the restaurant hero, the seasonal menu from `src/menu.json`, a local-only registration form, and the required footer/privacy disclosure.
 
 - **Repository:** https://github.com/Ajai8027/apex-restaurant-india
-- **Live preview:** added after deployment (see `COMPLETION_NOTE.txt`)
+- **Live deployment (HTTPS):** https://apex-restaurant-india.vercel.app/
 - **Stack:** React 18.3.1, Vite 5.4.21, CSS Modules, Node.js 22 LTS
 
 ## Setup
@@ -75,8 +75,8 @@ COMPLETION_NOTE.txt  submission note, URLs, test date and limitations
 ## QA evidence
 
 - `QA_TEST_CASES.csv` — all 17 scenarios with viewport, browser, actual result, status and evidence path.
-- `evidence/screenshots/` — real Chrome captures for each viewport and validation state.
-- `evidence/logs/` — browser console/network results, layout measurements and the production build log.
+- `evidence/screenshots/` — real Chrome captures for each viewport, the live HTTPS deployment and each validation state.
+- `evidence/logs/` — browser console/network results, layout measurements, live-deployment re-test results and the production build log.
 - `evidence/lighthouse/` — full mobile Lighthouse HTML and JSON reports.
 
 No secrets, real contact details or remote image dependencies are used.

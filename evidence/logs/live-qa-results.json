@@ -1,0 +1,452 @@
+{
+  "baseUrl": "https://apex-restaurant-india.vercel.app/",
+  "browserVersion": "Chrome/158.0.8127.107",
+  "date": "2026-12-08T14:19:22.279Z",
+  "layout": [
+    {
+      "viewport": {
+        "name": "live-small-mobile-320",
+        "width": 320,
+        "height": 900
+      },
+      "scrollWidth": 320,
+      "clientWidth": 320,
+      "innerWidth": 320,
+      "hasHorizontalOverflow": false,
+      "cardCount": 3,
+      "cards": [
+        {
+          "width": 280,
+          "height": 195,
+          "columns": "111.188px 166.812px"
+        },
+        {
+          "width": 280,
+          "height": 195,
+          "columns": "111.188px 166.812px"
+        },
+        {
+          "width": 280,
+          "height": 195,
+          "columns": "111.188px 166.812px"
+        }
+      ],
+      "registrationDisplay": "flex",
+      "registrationColumns": "none",
+      "images": [
+        {
+          "src": "https://apex-restaurant-india.vercel.app/assets/logo.svg",
+          "alt": "Apex Restaurant",
+          "complete": true,
+          "naturalWidth": 240,
+          "naturalHeight": 64
+        },
+        {
+          "src": "https://apex-restaurant-india.vercel.app/assets/hero.svg",
+          "alt": "An illustrated seasonal Indian thali with rice, vegetables, chutneys and fresh herbs.",
+          "complete": true,
+          "naturalWidth": 640,
+          "naturalHeight": 440
+        },
+        {
+          "src": "https://apex-restaurant-india.vercel.app/assets/harvest-bowl.svg",
+          "alt": "Illustration of Harvest grain bowl: Millet, roasted vegetables and lemon dressing.",
+          "complete": true,
+          "naturalWidth": 480,
+          "naturalHeight": 290
+        },
+        {
+          "src": "https://apex-restaurant-india.vercel.app/assets/tandoori-paneer.svg",
+          "alt": "Illustration of Tandoori paneer: Charred paneer, peppers and mint chutney.",
+          "complete": true,
+          "naturalWidth": 480,
+          "naturalHeight": 290
+        },
+        {
+          "src": "https://apex-restaurant-india.vercel.app/assets/coconut-pudding.svg",
+          "alt": "Illustration of Coconut pudding: Silky coconut, jaggery and toasted nuts.",
+          "complete": true,
+          "naturalWidth": 480,
+          "naturalHeight": 290
+        }
+      ],
+      "imagesMissingAlt": 0,
+      "h1Count": 1,
+      "menuNames": [
+        "Harvest grain bowl",
+        "Tandoori paneer",
+        "Coconut pudding"
+      ],
+      "prices": [
+        "₹320",
+        "₹390",
+        "₹210"
+      ]
+    },
+    {
+      "viewport": {
+        "name": "live-mobile-375",
+        "width": 375,
+        "height": 900
+      },
+      "scrollWidth": 375,
+      "clientWidth": 375,
+      "innerWidth": 375,
+      "hasHorizontalOverflow": false,
+      "cardCount": 3,
+      "cards": [
+        {
+          "width": 335,
+          "height": 195,
+          "columns": "133.188px 199.812px"
+        },
+        {
+          "width": 335,
+          "height": 195,
+          "columns": "133.188px 199.812px"
+        },
+        {
+          "width": 335,
+          "height": 195,
+          "columns": "133.188px 199.812px"
+        }
+      ],
+      "registrationDisplay": "flex",
+      "registrationColumns": "none",
+      "images": [
+        {
+          "src": "https://apex-restaurant-india.vercel.app/assets/logo.svg",
+          "alt": "Apex Restaurant",
+          "complete": true,
+          "naturalWidth": 240,
+          "naturalHeight": 64
+        },
+        {
+          "src": "https://apex-restaurant-india.vercel.app/assets/hero.svg",
+          "alt": "An illustrated seasonal Indian thali with rice, vegetables, chutneys and fresh herbs.",
+          "complete": true,
+          "naturalWidth": 640,
+          "naturalHeight": 440
+        },
+        {
+          "src": "https://apex-restaurant-india.vercel.app/assets/harvest-bowl.svg",
+          "alt": "Illustration of Harvest grain bowl: Millet, roasted vegetables and lemon dressing.",
+          "complete": true,
+          "naturalWidth": 480,
+          "naturalHeight": 290
+        },
+        {
+          "src": "https://apex-restaurant-india.vercel.app/assets/tandoori-paneer.svg",
+          "alt": "Illustration of Tandoori paneer: Charred paneer, peppers and mint chutney.",
+          "complete": true,
+          "naturalWidth": 480,
+          "naturalHeight": 290
+        },
+        {
+          "src": "https://apex-restaurant-india.vercel.app/assets/coconut-pudding.svg",
+          "alt": "Illustration of Coconut pudding: Silky coconut, jaggery and toasted nuts.",
+          "complete": true,
+          "naturalWidth": 480,
+          "naturalHeight": 290
+        }
+      ],
+      "imagesMissingAlt": 0,
+      "h1Count": 1,
+      "menuNames": [
+        "Harvest grain bowl",
+        "Tandoori paneer",
+        "Coconut pudding"
+      ],
+      "prices": [
+        "₹320",
+        "₹390",
+        "₹210"
+      ]
+    },
+    {
+      "viewport": {
+        "name": "live-tablet-768",
+        "width": 768,
+        "height": 1024
+      },
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "innerWidth": 768,
+      "hasHorizontalOverflow": false,
+      "cardCount": 3,
+      "cards": [
+        {
+          "width": 211,
+          "height": 253,
+          "columns": "208.656px"
+        },
+        {
+          "width": 211,
+          "height": 253,
+          "columns": "208.672px"
+        },
+        {
+          "width": 211,
+          "height": 253,
+          "columns": "208.672px"
+        }
+      ],
+      "registrationDisplay": "grid",
+      "registrationColumns": "276px 276px",
+      "images": [
+        {
+          "src": "https://apex-restaurant-india.vercel.app/assets/logo.svg",
+          "alt": "Apex Restaurant",
+          "complete": true,
+          "naturalWidth": 240,
+          "naturalHeight": 64
+        },
+        {
+          "src": "https://apex-restaurant-india.vercel.app/assets/hero.svg",
+          "alt": "An illustrated seasonal Indian thali with rice, vegetables, chutneys and fresh herbs.",
+          "complete": true,
+          "naturalWidth": 640,
+          "naturalHeight": 440
+        },
+        {
+          "src": "https://apex-restaurant-india.vercel.app/assets/harvest-bowl.svg",
+          "alt": "Illustration of Harvest grain bowl: Millet, roasted vegetables and lemon dressing.",
+          "complete": true,
+          "naturalWidth": 480,
+          "naturalHeight": 290
+        },
+        {
+          "src": "https://apex-restaurant-india.vercel.app/assets/tandoori-paneer.svg",
+          "alt": "Illustration of Tandoori paneer: Charred paneer, peppers and mint chutney.",
+          "complete": true,
+          "naturalWidth": 480,
+          "naturalHeight": 290
+        },
+        {
+          "src": "https://apex-restaurant-india.vercel.app/assets/coconut-pudding.svg",
+          "alt": "Illustration of Coconut pudding: Silky coconut, jaggery and toasted nuts.",
+          "complete": true,
+          "naturalWidth": 480,
+          "naturalHeight": 290
+        }
+      ],
+      "imagesMissingAlt": 0,
+      "h1Count": 1,
+      "menuNames": [
+        "Harvest grain bowl",
+        "Tandoori paneer",
+        "Coconut pudding"
+      ],
+      "prices": [
+        "₹320",
+        "₹390",
+        "₹210"
+      ]
+    },
+    {
+      "viewport": {
+        "name": "live-desktop-1440",
+        "width": 1440,
+        "height": 900
+      },
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "innerWidth": 1440,
+      "hasHorizontalOverflow": false,
+      "cardCount": 3,
+      "cards": [
+        {
+          "width": 387,
+          "height": 339,
+          "columns": "384.656px"
+        },
+        {
+          "width": 387,
+          "height": 339,
+          "columns": "384.672px"
+        },
+        {
+          "width": 387,
+          "height": 339,
+          "columns": "384.656px"
+        }
+      ],
+      "registrationDisplay": "grid",
+      "registrationColumns": "536px 536px",
+      "images": [
+        {
+          "src": "https://apex-restaurant-india.vercel.app/assets/logo.svg",
+          "alt": "Apex Restaurant",
+          "complete": true,
+          "naturalWidth": 240,
+          "naturalHeight": 64
+        },
+        {
+          "src": "https://apex-restaurant-india.vercel.app/assets/hero.svg",
+          "alt": "An illustrated seasonal Indian thali with rice, vegetables, chutneys and fresh herbs.",
+          "complete": true,
+          "naturalWidth": 640,
+          "naturalHeight": 440
+        },
+        {
+          "src": "https://apex-restaurant-india.vercel.app/assets/harvest-bowl.svg",
+          "alt": "Illustration of Harvest grain bowl: Millet, roasted vegetables and lemon dressing.",
+          "complete": true,
+          "naturalWidth": 480,
+          "naturalHeight": 290
+        },
+        {
+          "src": "https://apex-restaurant-india.vercel.app/assets/tandoori-paneer.svg",
+          "alt": "Illustration of Tandoori paneer: Charred paneer, peppers and mint chutney.",
+          "complete": true,
+          "naturalWidth": 480,
+          "naturalHeight": 290
+        },
+        {
+          "src": "https://apex-restaurant-india.vercel.app/assets/coconut-pudding.svg",
+          "alt": "Illustration of Coconut pudding: Silky coconut, jaggery and toasted nuts.",
+          "complete": true,
+          "naturalWidth": 480,
+          "naturalHeight": 290
+        }
+      ],
+      "imagesMissingAlt": 0,
+      "h1Count": 1,
+      "menuNames": [
+        "Harvest grain bowl",
+        "Tandoori paneer",
+        "Coconut pudding"
+      ],
+      "prices": [
+        "₹320",
+        "₹390",
+        "₹210"
+      ]
+    }
+  ],
+  "form": {
+    "empty": {
+      "values": {
+        "name": "",
+        "email": "",
+        "consent": false
+      },
+      "ariaInvalid": {
+        "name": "true",
+        "email": "true",
+        "consent": "true"
+      },
+      "describedBy": {
+        "name": ":r0:-name-error",
+        "email": ":r0:-email-error",
+        "consent": ":r0:-consent-error"
+      },
+      "errors": [
+        "Enter your full name (at least 2 characters).",
+        "Enter a valid email address, for example alex@example.com.",
+        "Please agree to receive menu updates."
+      ],
+      "statusText": null,
+      "focused": {
+        "tag": "INPUT",
+        "name": "fullName",
+        "role": null
+      }
+    },
+    "badEmail": {
+      "values": {
+        "name": "Alex Example",
+        "email": "alex@example",
+        "consent": true
+      },
+      "ariaInvalid": {
+        "name": "false",
+        "email": "true",
+        "consent": "false"
+      },
+      "describedBy": {
+        "name": null,
+        "email": ":r0:-email-error",
+        "consent": null
+      },
+      "errors": [
+        "Enter a valid email address, for example alex@example.com."
+      ],
+      "statusText": null,
+      "focused": {
+        "tag": "INPUT",
+        "name": "email",
+        "role": null
+      }
+    },
+    "noConsent": {
+      "values": {
+        "name": "Alex Example",
+        "email": "alex@example.com",
+        "consent": false
+      },
+      "ariaInvalid": {
+        "name": "false",
+        "email": "false",
+        "consent": "true"
+      },
+      "describedBy": {
+        "name": null,
+        "email": null,
+        "consent": ":r0:-consent-error"
+      },
+      "errors": [
+        "Please agree to receive menu updates."
+      ],
+      "statusText": null,
+      "focused": {
+        "tag": "INPUT",
+        "name": "consent",
+        "role": null
+      }
+    },
+    "valid": {
+      "values": {
+        "name": "",
+        "email": "",
+        "consent": false
+      },
+      "ariaInvalid": {
+        "name": "false",
+        "email": "false",
+        "consent": "false"
+      },
+      "describedBy": {
+        "name": null,
+        "email": null,
+        "consent": null
+      },
+      "errors": [],
+      "statusText": "Thanks for registering for menu updates.",
+      "focused": {
+        "tag": "P",
+        "name": null,
+        "role": "status"
+      }
+    },
+    "requestsDuringSubmit": 0
+  },
+  "console": {
+    "messages": [],
+    "pageErrors": [],
+    "errorCount": 0,
+    "warningCount": 0
+  },
+  "requests": {
+    "total": 69,
+    "external": []
+  },
+  "responses": {
+    "non2xx": [],
+    "total": 63
+  },
+  "navigation": {
+    "registrationHash": "#registration",
+    "registrationInView": true
+  }
+}
