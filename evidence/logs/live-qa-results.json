@@ -1,7 +1,7 @@
 {
   "baseUrl": "https://apex-restaurant-india.vercel.app/",
   "browserVersion": "Chrome/158.0.8127.107",
-  "date": "2026-12-08T14:41:03.412Z",
+  "date": "2026-12-08T15:08:51.922Z",
   "layout": [
     {
       "viewport": {
@@ -35,35 +35,35 @@
       "registrationColumns": "none",
       "images": [
         {
-          "src": "https://apex-restaurant-india.vercel.app/assets/logo.svg",
+          "src": "https://apex-restaurant-india.vercel.app/assets/images/logo.svg",
           "alt": "Apex Restaurant",
           "complete": true,
           "naturalWidth": 240,
           "naturalHeight": 64
         },
         {
-          "src": "https://apex-restaurant-india.vercel.app/assets/hero.svg",
+          "src": "https://apex-restaurant-india.vercel.app/assets/images/hero.svg",
           "alt": "An illustrated seasonal Indian thali with rice, vegetables, chutneys and fresh herbs.",
           "complete": true,
           "naturalWidth": 640,
           "naturalHeight": 440
         },
         {
-          "src": "https://apex-restaurant-india.vercel.app/assets/harvest-bowl.svg",
+          "src": "https://apex-restaurant-india.vercel.app/assets/images/harvest-bowl.svg",
           "alt": "Illustration of Harvest grain bowl: Millet, roasted vegetables and lemon dressing.",
           "complete": true,
           "naturalWidth": 480,
           "naturalHeight": 290
         },
         {
-          "src": "https://apex-restaurant-india.vercel.app/assets/tandoori-paneer.svg",
+          "src": "https://apex-restaurant-india.vercel.app/assets/images/tandoori-paneer.svg",
           "alt": "Illustration of Tandoori paneer: Charred paneer, peppers and mint chutney.",
           "complete": true,
           "naturalWidth": 480,
           "naturalHeight": 290
         },
         {
-          "src": "https://apex-restaurant-india.vercel.app/assets/coconut-pudding.svg",
+          "src": "https://apex-restaurant-india.vercel.app/assets/images/coconut-pudding.svg",
           "alt": "Illustration of Coconut pudding: Silky coconut, jaggery and toasted nuts.",
           "complete": true,
           "naturalWidth": 480,
@@ -115,35 +115,35 @@
       "registrationColumns": "none",
       "images": [
         {
-          "src": "https://apex-restaurant-india.vercel.app/assets/logo.svg",
+          "src": "https://apex-restaurant-india.vercel.app/assets/images/logo.svg",
           "alt": "Apex Restaurant",
           "complete": true,
           "naturalWidth": 240,
           "naturalHeight": 64
         },
         {
-          "src": "https://apex-restaurant-india.vercel.app/assets/hero.svg",
+          "src": "https://apex-restaurant-india.vercel.app/assets/images/hero.svg",
           "alt": "An illustrated seasonal Indian thali with rice, vegetables, chutneys and fresh herbs.",
           "complete": true,
           "naturalWidth": 640,
           "naturalHeight": 440
         },
         {
-          "src": "https://apex-restaurant-india.vercel.app/assets/harvest-bowl.svg",
+          "src": "https://apex-restaurant-india.vercel.app/assets/images/harvest-bowl.svg",
           "alt": "Illustration of Harvest grain bowl: Millet, roasted vegetables and lemon dressing.",
           "complete": true,
           "naturalWidth": 480,
           "naturalHeight": 290
         },
         {
-          "src": "https://apex-restaurant-india.vercel.app/assets/tandoori-paneer.svg",
+          "src": "https://apex-restaurant-india.vercel.app/assets/images/tandoori-paneer.svg",
           "alt": "Illustration of Tandoori paneer: Charred paneer, peppers and mint chutney.",
           "complete": true,
           "naturalWidth": 480,
           "naturalHeight": 290
         },
         {
-          "src": "https://apex-restaurant-india.vercel.app/assets/coconut-pudding.svg",
+          "src": "https://apex-restaurant-india.vercel.app/assets/images/coconut-pudding.svg",
           "alt": "Illustration of Coconut pudding: Silky coconut, jaggery and toasted nuts.",
           "complete": true,
           "naturalWidth": 480,
@@ -195,35 +195,35 @@
       "registrationColumns": "276px 276px",
       "images": [
         {
-          "src": "https://apex-restaurant-india.vercel.app/assets/logo.svg",
+          "src": "https://apex-restaurant-india.vercel.app/assets/images/logo.svg",
           "alt": "Apex Restaurant",
           "complete": true,
           "naturalWidth": 240,
           "naturalHeight": 64
         },
         {
-          "src": "https://apex-restaurant-india.vercel.app/assets/hero.svg",
+          "src": "https://apex-restaurant-india.vercel.app/assets/images/hero.svg",
           "alt": "An illustrated seasonal Indian thali with rice, vegetables, chutneys and fresh herbs.",
           "complete": true,
           "naturalWidth": 640,
           "naturalHeight": 440
         },
         {
-          "src": "https://apex-restaurant-india.vercel.app/assets/harvest-bowl.svg",
+          "src": "https://apex-restaurant-india.vercel.app/assets/images/harvest-bowl.svg",
           "alt": "Illustration of Harvest grain bowl: Millet, roasted vegetables and lemon dressing.",
           "complete": true,
           "naturalWidth": 480,
           "naturalHeight": 290
         },
         {
-          "src": "https://apex-restaurant-india.vercel.app/assets/tandoori-paneer.svg",
+          "src": "https://apex-restaurant-india.vercel.app/assets/images/tandoori-paneer.svg",
           "alt": "Illustration of Tandoori paneer: Charred paneer, peppers and mint chutney.",
           "complete": true,
           "naturalWidth": 480,
           "naturalHeight": 290
         },
         {
-          "src": "https://apex-restaurant-india.vercel.app/assets/coconut-pudding.svg",
+          "src": "https://apex-restaurant-india.vercel.app/assets/images/coconut-pudding.svg",
           "alt": "Illustration of Coconut pudding: Silky coconut, jaggery and toasted nuts.",
           "complete": true,
           "naturalWidth": 480,
@@ -275,35 +275,35 @@
       "registrationColumns": "536px 536px",
       "images": [
         {
-          "src": "https://apex-restaurant-india.vercel.app/assets/logo.svg",
+          "src": "https://apex-restaurant-india.vercel.app/assets/images/logo.svg",
           "alt": "Apex Restaurant",
           "complete": true,
           "naturalWidth": 240,
           "naturalHeight": 64
         },
         {
-          "src": "https://apex-restaurant-india.vercel.app/assets/hero.svg",
+          "src": "https://apex-restaurant-india.vercel.app/assets/images/hero.svg",
           "alt": "An illustrated seasonal Indian thali with rice, vegetables, chutneys and fresh herbs.",
           "complete": true,
           "naturalWidth": 640,
           "naturalHeight": 440
         },
         {
-          "src": "https://apex-restaurant-india.vercel.app/assets/harvest-bowl.svg",
+          "src": "https://apex-restaurant-india.vercel.app/assets/images/harvest-bowl.svg",
           "alt": "Illustration of Harvest grain bowl: Millet, roasted vegetables and lemon dressing.",
           "complete": true,
           "naturalWidth": 480,
           "naturalHeight": 290
         },
         {
-          "src": "https://apex-restaurant-india.vercel.app/assets/tandoori-paneer.svg",
+          "src": "https://apex-restaurant-india.vercel.app/assets/images/tandoori-paneer.svg",
           "alt": "Illustration of Tandoori paneer: Charred paneer, peppers and mint chutney.",
           "complete": true,
           "naturalWidth": 480,
           "naturalHeight": 290
         },
         {
-          "src": "https://apex-restaurant-india.vercel.app/assets/coconut-pudding.svg",
+          "src": "https://apex-restaurant-india.vercel.app/assets/images/coconut-pudding.svg",
           "alt": "Illustration of Coconut pudding: Silky coconut, jaggery and toasted nuts.",
           "complete": true,
           "naturalWidth": 480,
@@ -443,7 +443,7 @@
   },
   "responses": {
     "non2xx": [],
-    "total": 60
+    "total": 64
   },
   "navigation": {
     "registrationHash": "#registration",
