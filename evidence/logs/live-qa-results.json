@@ -1,7 +1,7 @@
 {
   "baseUrl": "https://apex-restaurant-india.vercel.app/",
   "browserVersion": "Chrome/158.0.8127.107",
-  "date": "2026-12-08T14:19:22.279Z",
+  "date": "2026-12-08T14:41:03.412Z",
   "layout": [
     {
       "viewport": {
@@ -443,7 +443,7 @@
   },
   "responses": {
     "non2xx": [],
-    "total": 63
+    "total": 60
   },
   "navigation": {
     "registrationHash": "#registration",
