@@ -1,0 +1,22 @@
+{
+  "name": "apex-restaurant",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Responsive single-page React landing page for Apex Restaurant, a seasonal Indian kitchen.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "vite": "5.4.21"
+  }
+}

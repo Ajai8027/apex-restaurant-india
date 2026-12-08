@@ -1,0 +1,133 @@
+.header {
+  position: relative;
+  z-index: 10;
+}
+
+.inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  width: min(100% - 40px, 1200px);
+  margin: 0 auto;
+  padding-block: 16px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.brand img {
+  width: auto;
+  height: 38px;
+}
+
+.toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 44px;
+  padding: 6px 12px;
+  border: 1px solid rgb(35 60 50 / 24%);
+  border-radius: var(--radius-control);
+  background: transparent;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.toggle:hover {
+  background: rgb(35 60 50 / 6%);
+}
+
+.toggleIcon {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 18px;
+}
+
+.toggleIcon span {
+  display: block;
+  height: 2px;
+  border-radius: 1px;
+  background: currentcolor;
+}
+
+.nav {
+  display: none;
+  width: 100%;
+}
+
+.nav[data-open='true'] {
+  display: block;
+}
+
+.navList {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin: 0;
+  padding: 8px 0 2px;
+  border-top: 1px solid rgb(35 60 50 / 12%);
+  list-style: none;
+}
+
+.navList a {
+  display: block;
+  padding: 11px 4px;
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.navList a:hover {
+  color: var(--orange-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (min-width: 600px) {
+  .brand img {
+    height: 40px;
+  }
+}
+
+@media (min-width: 768px) {
+  .inner {
+    flex-wrap: nowrap;
+    width: min(100% - 96px, 1200px);
+    padding-block: 18px;
+  }
+
+  .brand img {
+    height: 40px;
+  }
+
+  .toggle {
+    display: none;
+  }
+
+  .nav,
+  .nav[data-open='false'] {
+    display: block;
+    width: auto;
+  }
+
+  .navList {
+    flex-direction: row;
+    align-items: center;
+    gap: 32px;
+    padding: 0;
+    border-top: 0;
+  }
+
+  .navList a {
+    padding: 8px 0;
+  }
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "harvest-bowl",
+    "name": "Harvest grain bowl",
+    "description": "Millet, roasted vegetables and lemon dressing.",
+    "price_inr": 320,
+    "image": "assets/harvest-bowl.svg"
+  },
+  {
+    "id": "tandoori-paneer",
+    "name": "Tandoori paneer",
+    "description": "Charred paneer, peppers and mint chutney.",
+    "price_inr": 390,
+    "image": "assets/tandoori-paneer.svg"
+  },
+  {
+    "id": "coconut-pudding",
+    "name": "Coconut pudding",
+    "description": "Silky coconut, jaggery and toasted nuts.",
+    "price_inr": 210,
+    "image": "assets/coconut-pudding.svg"
+  }
+]
