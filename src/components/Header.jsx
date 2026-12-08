@@ -25,7 +25,7 @@ export default function Header() {
     <header className={styles.header}>
       <div className={styles.inner}>
         <a className={styles.brand} href="#main">
-          <img src="/assets/logo.svg" alt="Apex Restaurant" width="240" height="64" />
+          <img src="/assets/images/logo.svg" alt="Apex Restaurant" width="240" height="64" />
         </a>
 
         <button

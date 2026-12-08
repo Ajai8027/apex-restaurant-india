@@ -23,30 +23,35 @@ Reviewer access
 - Deployment: the Vercel production URL is publicly reachable over HTTPS.
 - Google Drive: open the submission folder that contains this note and share it
   with the reviewer as Viewer (read-only) by 11 December 2026. The folder holds
-  the source ZIP, README, completed QA CSV, screenshots, Lighthouse report,
-  build/console evidence and this note.
+  the static page, source ZIP, README, completed QA CSV, screenshots, Lighthouse
+  report, build/console evidence and this note.
 
 How to run locally
 ------------------
 Requires Node.js 22 LTS and npm.
 
   npm install
-  npm run dev           # development server
-  npm run build         # production build into dist/
-  npm run preview       # serve the production build
-  npm run build:offline # production build plus offline/index.html
+  npm run dev           # React development server at /src/app.html
+  npm run build         # regenerate index.html, assets/css and assets/js
+  npm run build:vercel  # production output in dist/ for deployment
+  npm run preview       # build the deployment output and serve it
 
-package-lock.json is committed. node_modules/ and dist/ are excluded from the
-repository and from the source ZIP.
+package-lock.json is committed. node_modules/, dist/ and .vercel/ are excluded
+from the repository and from the source ZIP.
 
-Offline version
----------------
-offline/index.html is a single self-contained file containing the same React
-application, CSS and SVG artwork embedded directly in the HTML. It can be opened
-by double-clicking, with no server or internet connection, and keeps the full
-layout, navigation and local-only form validation. It made zero network
-requests when tested in Chrome with networking disabled. See
-evidence/offline/ for the results and screenshots.
+Static page
+-----------
+index.html is the only index.html in the project. It loads the compiled
+stylesheet, script and SVG images from the local assets/css, assets/js and
+assets/images folders using relative paths, so it can be opened by
+double-clicking with no server or internet connection. It keeps the full layout,
+navigation and local-only form validation, makes no external network requests,
+and was tested in Chrome with networking disabled. See evidence/offline/ for the
+results and screenshots.
+
+The React source remains available in src/ and the Vite entry is src/app.html.
+Running npm run build regenerates the static page and assets without creating a
+second HTML copy; npm run build:vercel creates dist/index.html for deployment.
 
 What was built
 --------------
@@ -83,11 +88,12 @@ Vite preview and, for QA17, against the live Vercel HTTPS URL.
 - Console/network: evidence/logs/console-log.json and
   evidence/logs/console-live.json (0 errors, 0 warnings, 0 page exceptions,
   no external requests)
-- Offline: evidence/offline/offline-qa-results.json and
+- Static page: evidence/offline/offline-qa-results.json and
   evidence/offline/offline-console.json, with screenshots at 320, 375, 768 and
-  1440px, validation states and keyboard focus; 0 network requests while
-  offline.
-- Build: evidence/logs/build-output.txt (vite 5.4.21, 37 modules, no warnings)
+  1440px, validation states and keyboard focus; 0 external network requests
+  while offline.
+- Build: evidence/logs/build-output.txt (vite 5.4.21, 37 modules, no warnings;
+  generated index.html, assets/css/styles.css and assets/js/app.js)
 - Lighthouse: evidence/lighthouse/lighthouse-mobile.report.html and .json
   Lighthouse 13.7.0, mobile emulation, simulated throttling, Chrome
   158.0.8127.107: Performance 99, Accessibility 100, Best Practices 100,

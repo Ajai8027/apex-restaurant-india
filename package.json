@@ -9,9 +9,9 @@
   },
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
-    "build:offline": "npm run build && node scripts/build-offline.mjs",
-    "preview": "vite preview"
+    "build": "node scripts/build-static.mjs",
+    "build:vercel": "vite build && node scripts/prepare-vercel.mjs",
+    "preview": "npm run build:vercel && vite preview"
   },
   "dependencies": {
     "react": "18.3.1",

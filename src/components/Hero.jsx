@@ -20,7 +20,7 @@ export default function Hero() {
 
         <div className={styles.media}>
           <img
-            src="/assets/hero.svg"
+            src="/assets/images/hero.svg"
             alt="An illustrated seasonal Indian thali with rice, vegetables, chutneys and fresh herbs."
             width="640"
             height="440"

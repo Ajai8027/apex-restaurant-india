@@ -1,7 +1,7 @@
 {
   "baseUrl": "http://127.0.0.1:4173/",
   "browserVersion": "Chrome/158.0.8127.107",
-  "date": "2026-12-08T14:37:25.562Z",
+  "date": "2026-12-08T15:05:51.472Z",
   "layout": [
     {
       "viewport": {
@@ -15,7 +15,7 @@
       "hasHorizontalOverflow": false,
       "images": [
         {
-          "src": "http://127.0.0.1:4173/assets/logo.svg",
+          "src": "http://127.0.0.1:4173/assets/images/logo.svg",
           "alt": "Apex Restaurant",
           "complete": true,
           "naturalWidth": 240,
@@ -24,7 +24,7 @@
           "renderedHeight": 38
         },
         {
-          "src": "http://127.0.0.1:4173/assets/hero.svg",
+          "src": "http://127.0.0.1:4173/assets/images/hero.svg",
           "alt": "An illustrated seasonal Indian thali with rice, vegetables, chutneys and fresh herbs.",
           "complete": true,
           "naturalWidth": 640,
@@ -33,7 +33,7 @@
           "renderedHeight": 193
         },
         {
-          "src": "http://127.0.0.1:4173/assets/harvest-bowl.svg",
+          "src": "http://127.0.0.1:4173/assets/images/harvest-bowl.svg",
           "alt": "Illustration of Harvest grain bowl: Millet, roasted vegetables and lemon dressing.",
           "complete": true,
           "naturalWidth": 480,
@@ -42,7 +42,7 @@
           "renderedHeight": 193
         },
         {
-          "src": "http://127.0.0.1:4173/assets/tandoori-paneer.svg",
+          "src": "http://127.0.0.1:4173/assets/images/tandoori-paneer.svg",
           "alt": "Illustration of Tandoori paneer: Charred paneer, peppers and mint chutney.",
           "complete": true,
           "naturalWidth": 480,
@@ -51,7 +51,7 @@
           "renderedHeight": 193
         },
         {
-          "src": "http://127.0.0.1:4173/assets/coconut-pudding.svg",
+          "src": "http://127.0.0.1:4173/assets/images/coconut-pudding.svg",
           "alt": "Illustration of Coconut pudding: Silky coconut, jaggery and toasted nuts.",
           "complete": true,
           "naturalWidth": 480,
@@ -114,7 +114,7 @@
       "hasHorizontalOverflow": false,
       "images": [
         {
-          "src": "http://127.0.0.1:4173/assets/logo.svg",
+          "src": "http://127.0.0.1:4173/assets/images/logo.svg",
           "alt": "Apex Restaurant",
           "complete": true,
           "naturalWidth": 240,
@@ -123,7 +123,7 @@
           "renderedHeight": 38
         },
         {
-          "src": "http://127.0.0.1:4173/assets/hero.svg",
+          "src": "http://127.0.0.1:4173/assets/images/hero.svg",
           "alt": "An illustrated seasonal Indian thali with rice, vegetables, chutneys and fresh herbs.",
           "complete": true,
           "naturalWidth": 640,
@@ -132,7 +132,7 @@
           "renderedHeight": 230
         },
         {
-          "src": "http://127.0.0.1:4173/assets/harvest-bowl.svg",
+          "src": "http://127.0.0.1:4173/assets/images/harvest-bowl.svg",
           "alt": "Illustration of Harvest grain bowl: Millet, roasted vegetables and lemon dressing.",
           "complete": true,
           "naturalWidth": 480,
@@ -141,7 +141,7 @@
           "renderedHeight": 193
         },
         {
-          "src": "http://127.0.0.1:4173/assets/tandoori-paneer.svg",
+          "src": "http://127.0.0.1:4173/assets/images/tandoori-paneer.svg",
           "alt": "Illustration of Tandoori paneer: Charred paneer, peppers and mint chutney.",
           "complete": true,
           "naturalWidth": 480,
@@ -150,7 +150,7 @@
           "renderedHeight": 193
         },
         {
-          "src": "http://127.0.0.1:4173/assets/coconut-pudding.svg",
+          "src": "http://127.0.0.1:4173/assets/images/coconut-pudding.svg",
           "alt": "Illustration of Coconut pudding: Silky coconut, jaggery and toasted nuts.",
           "complete": true,
           "naturalWidth": 480,
@@ -213,7 +213,7 @@
       "hasHorizontalOverflow": false,
       "images": [
         {
-          "src": "http://127.0.0.1:4173/assets/logo.svg",
+          "src": "http://127.0.0.1:4173/assets/images/logo.svg",
           "alt": "Apex Restaurant",
           "complete": true,
           "naturalWidth": 240,
@@ -222,7 +222,7 @@
           "renderedHeight": 40
         },
         {
-          "src": "http://127.0.0.1:4173/assets/hero.svg",
+          "src": "http://127.0.0.1:4173/assets/images/hero.svg",
           "alt": "An illustrated seasonal Indian thali with rice, vegetables, chutneys and fresh herbs.",
           "complete": true,
           "naturalWidth": 640,
@@ -231,7 +231,7 @@
           "renderedHeight": 440
         },
         {
-          "src": "http://127.0.0.1:4173/assets/harvest-bowl.svg",
+          "src": "http://127.0.0.1:4173/assets/images/harvest-bowl.svg",
           "alt": "Illustration of Harvest grain bowl: Millet, roasted vegetables and lemon dressing.",
           "complete": true,
           "naturalWidth": 480,
@@ -240,7 +240,7 @@
           "renderedHeight": 126
         },
         {
-          "src": "http://127.0.0.1:4173/assets/tandoori-paneer.svg",
+          "src": "http://127.0.0.1:4173/assets/images/tandoori-paneer.svg",
           "alt": "Illustration of Tandoori paneer: Charred paneer, peppers and mint chutney.",
           "complete": true,
           "naturalWidth": 480,
@@ -249,7 +249,7 @@
           "renderedHeight": 126
         },
         {
-          "src": "http://127.0.0.1:4173/assets/coconut-pudding.svg",
+          "src": "http://127.0.0.1:4173/assets/images/coconut-pudding.svg",
           "alt": "Illustration of Coconut pudding: Silky coconut, jaggery and toasted nuts.",
           "complete": true,
           "naturalWidth": 480,
@@ -312,7 +312,7 @@
       "hasHorizontalOverflow": false,
       "images": [
         {
-          "src": "http://127.0.0.1:4173/assets/logo.svg",
+          "src": "http://127.0.0.1:4173/assets/images/logo.svg",
           "alt": "Apex Restaurant",
           "complete": true,
           "naturalWidth": 240,
@@ -321,7 +321,7 @@
           "renderedHeight": 40
         },
         {
-          "src": "http://127.0.0.1:4173/assets/hero.svg",
+          "src": "http://127.0.0.1:4173/assets/images/hero.svg",
           "alt": "An illustrated seasonal Indian thali with rice, vegetables, chutneys and fresh herbs.",
           "complete": true,
           "naturalWidth": 640,
@@ -330,7 +330,7 @@
           "renderedHeight": 383
         },
         {
-          "src": "http://127.0.0.1:4173/assets/harvest-bowl.svg",
+          "src": "http://127.0.0.1:4173/assets/images/harvest-bowl.svg",
           "alt": "Illustration of Harvest grain bowl: Millet, roasted vegetables and lemon dressing.",
           "complete": true,
           "naturalWidth": 480,
@@ -339,7 +339,7 @@
           "renderedHeight": 232
         },
         {
-          "src": "http://127.0.0.1:4173/assets/tandoori-paneer.svg",
+          "src": "http://127.0.0.1:4173/assets/images/tandoori-paneer.svg",
           "alt": "Illustration of Tandoori paneer: Charred paneer, peppers and mint chutney.",
           "complete": true,
           "naturalWidth": 480,
@@ -348,7 +348,7 @@
           "renderedHeight": 232
         },
         {
-          "src": "http://127.0.0.1:4173/assets/coconut-pudding.svg",
+          "src": "http://127.0.0.1:4173/assets/images/coconut-pudding.svg",
           "alt": "Illustration of Coconut pudding: Silky coconut, jaggery and toasted nuts.",
           "complete": true,
           "naturalWidth": 480,
