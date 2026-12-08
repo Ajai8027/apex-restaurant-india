@@ -21,7 +21,7 @@ export default function Menu() {
             <article key={item.id} className={styles.card}>
               <div className={styles.media}>
                 <img
-                  src={`${import.meta.env.BASE_URL}${item.image}`}
+                  src={item.image}
                   alt={`Illustration of ${item.name}: ${item.description}`}
                   width="480"
                   height="290"

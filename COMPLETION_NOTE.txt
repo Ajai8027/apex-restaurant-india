@@ -31,12 +31,22 @@ How to run locally
 Requires Node.js 22 LTS and npm.
 
   npm install
-  npm run dev       # development server
-  npm run build     # production build into dist/
-  npm run preview   # serve the production build
+  npm run dev           # development server
+  npm run build         # production build into dist/
+  npm run preview       # serve the production build
+  npm run build:offline # production build plus offline/index.html
 
 package-lock.json is committed. node_modules/ and dist/ are excluded from the
 repository and from the source ZIP.
+
+Offline version
+---------------
+offline/index.html is a single self-contained file containing the same React
+application, CSS and SVG artwork embedded directly in the HTML. It can be opened
+by double-clicking, with no server or internet connection, and keeps the full
+layout, navigation and local-only form validation. It made zero network
+requests when tested in Chrome with networking disabled. See
+evidence/offline/ for the results and screenshots.
 
 What was built
 --------------
@@ -73,6 +83,10 @@ Vite preview and, for QA17, against the live Vercel HTTPS URL.
 - Console/network: evidence/logs/console-log.json and
   evidence/logs/console-live.json (0 errors, 0 warnings, 0 page exceptions,
   no external requests)
+- Offline: evidence/offline/offline-qa-results.json and
+  evidence/offline/offline-console.json, with screenshots at 320, 375, 768 and
+  1440px, validation states and keyboard focus; 0 network requests while
+  offline.
 - Build: evidence/logs/build-output.txt (vite 5.4.21, 37 modules, no warnings)
 - Lighthouse: evidence/lighthouse/lighthouse-mobile.report.html and .json
   Lighthouse 13.7.0, mobile emulation, simulated throttling, Chrome
