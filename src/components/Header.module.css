@@ -58,9 +58,9 @@
   background: currentcolor;
 }
 
+/* Mobile first: navigation hidden by default, shown when opened */
 .nav {
   display: none;
-  width: 100%;
 }
 
 .nav[data-open='true'] {
@@ -92,12 +92,7 @@
   text-underline-offset: 3px;
 }
 
-@media (min-width: 600px) {
-  .brand img {
-    height: 40px;
-  }
-}
-
+/* Desktop: navigation visible, toggle hidden */
 @media (min-width: 768px) {
   .inner {
     flex-wrap: nowrap;
