@@ -25,7 +25,7 @@
 
 .card {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: 40% minmax(0, 1fr);
   min-height: 195px;
   overflow: hidden;
   border: 1px solid rgb(35 60 50 / 8%);

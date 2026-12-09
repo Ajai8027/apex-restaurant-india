@@ -21,33 +21,53 @@ Reviewer access
 ---------------
 - GitHub: the repository is public, so no account or invitation is needed.
 - Deployment: the Vercel production URL is publicly reachable over HTTPS.
-- Google Drive: open the submission folder that contains this note and share it
-  with the reviewer as Viewer (read-only) by 11 December 2026. The folder holds
-  the static page, source ZIP, README, completed QA CSV, screenshots, Lighthouse
-  report, build/console evidence and this note.
+- Google Drive: upload the submission folder and share it with the reviewer as
+  Viewer (read-only) by 11 December 2026. The folder holds the self-contained
+  index.html, mobile and desktop PDF previews, source ZIP, README, completed QA
+  CSV, screenshots, Lighthouse report, build/console evidence and this note.
+
+Previewing from Google Drive
+----------------------------
+Google Drive does not render .html files as web pages; its viewer shows .html as
+source code, and Drive stopped hosting HTML sites in 2016. Therefore the folder
+provides three options:
+- Preview_Desktop.pdf and Preview_Mobile.pdf: full-page renders that Drive
+  displays natively on web, Android and iOS (mobile and desktop visual preview).
+- index.html: a self-contained single file (CSS, JavaScript and SVG images
+  inlined) that can be downloaded and opened from any folder without the assets/
+  folder, a server or an internet connection.
+- The public HTTPS URL, optionally embedded in a Google Site for an interactive
+  preview inside Google's ecosystem.
 
 How to run locally
 ------------------
 Requires Node.js 22 LTS and npm.
 
   npm install
-  npm run dev           # React development server at /src/app.html
-  npm run build         # regenerate index.html, assets/css and assets/js
-  npm run build:vercel  # production output in dist/ for deployment
-  npm run preview       # build the deployment output and serve it
+  npm run dev               # React development server at /src/app.html
+  npm run build             # regenerate index.html, assets/css and assets/js
+  npm run build:standalone  # one self-contained HTML file in standalone/
+  npm run build:vercel      # production output in dist/ for deployment
+  npm run preview           # build the deployment output and serve it
 
-package-lock.json is committed. node_modules/, dist/ and .vercel/ are excluded
-from the repository and from the source ZIP.
+package-lock.json is committed. node_modules/, dist/, standalone/ and .vercel/
+are excluded from the repository and from the source ZIP.
 
 Static page
 -----------
-index.html is the only index.html in the project. It loads the compiled
-stylesheet, script and SVG images from the local assets/css, assets/js and
-assets/images folders using relative paths, so it can be opened by
-double-clicking with no server or internet connection. It keeps the full layout,
-navigation and local-only form validation, makes no external network requests,
-and was tested in Chrome with networking disabled. See evidence/offline/ for the
-results and screenshots.
+The project's only source index.html loads the compiled stylesheet, script and
+SVG images from the local assets/css, assets/js and assets/images folders using
+relative paths, so it can be opened by double-clicking with no server or
+internet connection. It keeps the full layout, navigation and local-only form
+validation, makes no external network requests, and was tested in Chrome with
+networking disabled. See evidence/offline/ for the results and screenshots.
+
+The submission folder's index.html is a generated self-contained copy: the CSS
+and JavaScript are inlined and all SVG images are data URIs. It opens from any
+folder (including after downloading it from Drive) without the assets/ folder and
+was verified offline at 320, 375, 390, 768 and 1440px. Regenerate it with
+npm run build:standalone. Preview_Desktop.pdf and Preview_Mobile.pdf are
+full-page renders of the same build for viewing inside Google Drive.
 
 The React source remains available in src/ and the Vite entry is src/app.html.
 Running npm run build regenerates the static page and assets without creating a
@@ -75,10 +95,11 @@ requests.
 
 Testing and evidence
 --------------------
-All 17 QA cases were performed and are recorded in QA_TEST_CASES.csv with
+All 19 QA cases were performed and are recorded in QA_TEST_CASES.csv with
 actual results and evidence paths. Evidence was captured with real Chrome
 158.0.8127.107 (Chrome for Testing, headless) on Windows against the production
-Vite preview and, for QA17, against the live Vercel HTTPS URL.
+Vite preview, the live Vercel HTTPS URL (QA17) and the self-contained submission
+index.html (QA18).
 
 - Screenshots: evidence/screenshots/ (320, 375, 768 and 1440 layouts, mobile
   menu, keyboard focus, privacy target, and empty/email/consent/success states,
@@ -92,6 +113,10 @@ Vite preview and, for QA17, against the live Vercel HTTPS URL.
   evidence/offline/offline-console.json, with screenshots at 320, 375, 768 and
   1440px, validation states and keyboard focus; 0 external network requests
   while offline.
+- Google Drive previews: evidence/drive-preview/standalone-qa.json and
+  screenshots at 320/375/390/768/1440px for the self-contained index.html
+  (0 external requests), plus Preview_Desktop.pdf and Preview_Mobile.pdf
+  full-page renders for in-Drive viewing.
 - Build: evidence/logs/build-output.txt (vite 5.4.21, 37 modules, no warnings;
   generated index.html, assets/css/styles.css and assets/js/app.js)
 - Lighthouse: evidence/lighthouse/lighthouse-mobile.report.html and .json
@@ -112,3 +137,6 @@ Limitations and notes
   result. The required threshold (Performance >= 90) was met.
 - The Vercel deployment is on a free/hosted plan. Reviewers need only the public
   HTTPS URL; no account is required.
+- Google Drive shows .html files as source code rather than rendering them. The
+  folder therefore provides PDF previews and a portable single-file index.html;
+  the live URL remains the interactive option.

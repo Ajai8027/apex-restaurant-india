@@ -58,9 +58,10 @@
   background: currentcolor;
 }
 
-/* Mobile first: navigation hidden by default, shown when opened */
+/* Mobile first: navigation hidden by default, shown full-width when opened */
 .nav {
   display: none;
+  width: 100%;
 }
 
 .nav[data-open='true'] {

@@ -1,7 +1,7 @@
 {
   "baseUrl": "http://127.0.0.1:4173/",
   "browserVersion": "Chrome/158.0.8127.107",
-  "date": "2026-12-08T15:05:51.472Z",
+  "date": "2026-12-09T03:36:34.158Z",
   "layout": [
     {
       "viewport": {
@@ -618,7 +618,7 @@
     "warningCount": 0
   },
   "requests": {
-    "total": 101,
+    "total": 100,
     "external": []
   }
 }
