@@ -1,0 +1,30 @@
+Interactive preview inside Google Drive (optional)
+=================================================
+
+Google Drive itself shows .html files as source code, so the only way to get a
+truly interactive, rendered preview inside Google's ecosystem is to embed the
+public HTTPS deployment in a Google Site. This needs your Google account; the
+steps take about two minutes.
+
+1. Open https://sites.google.com and create a blank site.
+2. Choose Insert → Embed.
+3. Select "By URL" and paste:
+      https://apex-restaurant-india.vercel.app/
+4. Click Insert, then drag the embed to full width and a tall height so the
+   whole page scrolls inside it.
+5. Click Publish, then share the published Site as Viewer.
+6. Add the Site to this Drive folder (or share its link with the reviewer).
+
+The Site renders live on desktop, Android and iOS, so it behaves like the live
+preview. If "By URL" is unavailable, choose Insert → Embed → Embed code and
+paste this snippet instead:
+
+<iframe
+  src="https://apex-restaurant-india.vercel.app/"
+  title="Apex Restaurant live preview"
+  style="width:100%;height:100vh;border:0"
+  loading="lazy"
+></iframe>
+
+Reminder: the PDF previews (Preview_Desktop.pdf, Preview_Mobile.pdf) and the
+self-contained index.html already work without this optional step.
