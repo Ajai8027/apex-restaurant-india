@@ -13,6 +13,25 @@ Double-click `index.html`. It loads the compiled stylesheet, script and images f
 
 The page keeps the full behavior: responsive layouts, mobile navigation, hash links, menu rendering and local-only registration validation. It makes no external network requests and sends or stores no registration data.
 
+## Google Drive preview
+
+This project is ready to be shared on Google Drive:
+
+• **Live URL preview**: Google Drive can preview the live HTTPS deployment at
+  `https://apex-restaurant-india.vercel.app/`. This renders fully and matches
+  the live site (see QA17 in QA_TEST_CASES.csv).
+
+• **Offline file**: The `index.html` file at the project root can be
+  double-clicked to open locally with no server or network required. It keeps
+  the full layout, navigation, menu and form validation.
+
+To share on Google Drive:
+1. Upload the project folder to Google Drive.
+2. Share the folder with the reviewer as **Viewer (read-only)** by 11 December 2026.
+3. The reviewer can either:
+   - Click the live URL for a rendered preview in Drive, or
+   - Double-click `index.html` to open it locally (no server or internet needed).
+
 ## Setup
 
 ```bash
